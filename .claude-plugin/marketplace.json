@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-icims-jobs-api",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Pull live job postings from any iCIMS career site. A career-site URL or a plain company name in, structured jobs out, covering both public iCIMS surfaces.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-icims-jobs-api",
+      "source": "./apify-icims-jobs-api",
+      "skills": "./",
+      "description": "Pull live job postings from any iCIMS career site. A career-site URL or a plain company name in, structured jobs out, covering both public iCIMS surfaces.",
+      "keywords": ["apify","icims","jobs","ats","mcp","claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
